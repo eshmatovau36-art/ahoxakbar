@@ -1,0 +1,2 @@
+# ahoxakbar
+kutubxona
